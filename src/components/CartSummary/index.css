@@ -1,0 +1,50 @@
+/* Write your CSS here */
+.cart-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+.cart-summary {
+  width: 100%;
+  max-width: 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  text-align: center;
+}
+
+.cart-summary-heading {
+  font-size: 20px;
+  font-weight: 300;
+  color: #333;
+}
+
+.cart-summary-total-price {
+  color: #171f46;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.cart-summary-items {
+  font-size: 16px;
+  color: #757575;
+  margin: 10px 0;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: white;
+  font-size: 16px;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.checkout-button:hover {
+  background-color: #e65c00;
+}
